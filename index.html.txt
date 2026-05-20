@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sorry ❤️</title>
+
+<style>
+body{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:linear-gradient(to bottom, pink, #ffb6c1);
+font-family:Arial;
+flex-direction:column;
+text-align:center;
+overflow:hidden;
+}
+
+h1{
+font-size:55px;
+color:white;
+margin:10px;
+}
+
+p{
+font-size:22px;
+color:white;
+max-width:600px;
+line-height:1.6;
+}
+
+.heart{
+font-size:100px;
+animation:beat 1s infinite;
+}
+
+.flowers{
+font-size:40px;
+margin-top:10px;
+animation:float 3s infinite ease-in-out;
+}
+
+.music{
+margin-top:20px;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+@keyframes beat{
+0%{transform:scale(1);}
+50%{transform:scale(1.2);}
+100%{transform:scale(1);}
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-10px);}
+100%{transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="heart">❤️</div>
+
+<h1>I'm Sorry</h1>
+
+<p>
+What happened yesterday is in the past.<br>
+But we can control today and tomorrow.<br>
+I hope we don’t let one moment break something beautiful between us.
+</p>
+
+<div class="flowers">🌸🌷🌸🌷🌸</div>
+
+<!-- MUSIC -->
+<div class="music">
+<iframe width="320" height="180"
+src="https://www.youtube.com/embed?listType=search&list=Can't%20Take%20My%20Eyes%20Off%20You%20Morten%20Harket"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen>
+</iframe>
+</div>
+
+</body>
+</html>
